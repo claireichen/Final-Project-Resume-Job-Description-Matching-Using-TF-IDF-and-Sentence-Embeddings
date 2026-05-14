@@ -14,3 +14,29 @@ This project builds a machine learning pipeline that matches resumes to job desc
 1. Install required packages:
 ```bash
 pip install -r requirements.txt
+
+```
+2. Launch Jupyter Notebook:
+```bash
+   jupyter notebook
+```
+3. Open:
+```bash
+resume_job_matching_final.ipynb
+```
+
+## Required Packages
+- pandas
+- scikit-learn
+- matplotlib
+- jupyter
+- notebook
+
+## Project Pipeline
+1. Load resume and job description CSV files
+2. Clean and preprocess text
+3. Convert text to TF-IDF vectors
+4. Computer cosine similarity between resumes and jobs
+5. Rank jobs for each resume and resumes for each job
+6. Evaluate predictions using labeled data
+7. Visualize results with plots
