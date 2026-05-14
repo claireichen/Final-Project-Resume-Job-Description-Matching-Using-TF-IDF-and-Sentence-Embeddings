@@ -1,0 +1,6 @@
+```txt
+pandas
+scikit-learn
+matplotlib
+jupyter
+notebook
